@@ -22,22 +22,18 @@
 <p align="center">
   <a href="#-qbot">qBot</a> &bull;
   <a href="#-tdrainmeter">TDRainmeter</a> &bull;
-  <a href="#-tdr-tool">Tdr-Tool</a> &bull;
-  <a href="#-userid">UserID</a> &bull;
-  <a href="#-hasher">Hasher</a> &bull;
-  <a href="#-hashgen">Hashgen</a> &bull;
-  <a href="#-tertext">Tertext</a>
+  <a href="#-tdr-tool">Tdr-Tool</a>
 </p>
 
 <hr>
 
 ### 🧰 About
 
-- 🔐 I build **security &amp; automation CLI tools** for Termux, Linux, routers/NAS and Windows
-- 🤖 Projects range from a **zero-dependency Telegram bot** to **hash tooling**, **username OSINT** and a **desktop mod**
-- 🐍 Mostly **Python** &amp; **Bash**, shipped with tests, CI and automated releases
-- 📦 Several tools live on **PyPI** — one `pip install` away
-- 📱 Everything is tuned to run cleanly on **Termux**, not just desktop
+- 🔐 I build **security &amp; automation tools** for Termux, Linux, routers/NAS and Windows
+- 🤖 From a **zero-dependency Telegram bot** to a **4-in-1 terminal toolkit** and a **hacker desktop**
+- 🐍 Mostly **Python** &amp; **Bash**, with tests and clean, self-contained releases
+- 📦 Several tools on **PyPI** — one `pip install` away
+- 📱 Everything tuned to run cleanly on **Termux**, not just desktop
 
 <hr>
 
@@ -61,7 +57,7 @@
 <!-- ========================= TDRainmeter ========================= -->
 ### 🖥️ TDRainmeter
 
-> **Hacker-style portable desktop for Windows**, built with **Rainmeter**. A ready-to-run skin suite that turns a plain desktop into a live, terminal-inspired control panel — no install required.
+> **Hacker-style portable desktop for Windows**, built with **Rainmeter**. A ready-to-run skin suite (clock, fan gauges, network meters, audio visualizers, weather &amp; more) that turns a plain desktop into a live, terminal-inspired control panel — no install required.
 
 <p>
   <a href="https://github.com/TheDarkRoot/TDRainmeter"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -75,70 +71,28 @@
 <!-- ========================== Tdr-Tool ========================== -->
 ### 🧩 Tdr-Tool
 
-> An **all-in-one Termux/Linux toolkit** that bundles my CLI programs behind a single menu. Run each tool directly, return to the menu when it closes, or install any of them standalone. One-line `git clone` setup.
+> **All-in-one Termux/Linux toolkit** — four terminal tools under one menu. Launch any tool from the menu, or run each one **fully standalone** from its own folder. Clean, self-contained release (no CI/token clutter).
 
 <p>
   <a href="https://github.com/TheDarkRoot/Tdr-Tool"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/TheDarkRoot/Tdr-Tool/releases/tag/v2.2.1"><img src="https://img.shields.io/badge/RELEASE-v2.2.1-brightgreen?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/TheDarkRoot/Tdr-Tool/releases/tag/v1.2.7.0.0.1"><img src="https://img.shields.io/badge/RELEASE-v1.2.7.0.0.1-brightgreen?style=for-the-badge&logo=github"></a>
   <img src="https://img.shields.io/github/stars/TheDarkRoot/Tdr-Tool?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/Bash%20%7C%20Python-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/license-GPL--3.0-blue?style=for-the-badge">
 </p>
 
-<hr>
+**Bundled tools** — each also runs standalone (`cd <tool>`), and the Python ones install with `pip install .`:
 
-<!-- =========================== UserID =========================== -->
-### 🔎 UserID
+| Tool | What it does | Code | PyPI |
+|------|--------------|------|------|
+| 🔓 **Hasher** | Hash **cracker &amp; identifier** — auto-detect + 15 types (md/sha, ripemd160, mysql, mssql, NT/LM/NTLM), parallel wordlist cracking | [Code](https://github.com/TheDarkRoot/Tdr-Tool/tree/main/Hasher) | `pip install tdr-hasher` |
+| 🧮 **Hashgen** | **Generate 45 hash types** from any string at once | [Code](https://github.com/TheDarkRoot/Tdr-Tool/tree/main/Hashgen) | `pip install tdr-hashgen` |
+| 🔤 **Tertext** | **Word finder** from a set of letters — wildcards, Scrabble scoring, Turkish-aware | [Code](https://github.com/TheDarkRoot/Tdr-Tool/tree/main/Tertext) | `pip install tdr-tertext` |
+| 🔎 **UserID** | **Username OSINT** across **77+ sites** in parallel, JSON/CSV export | [Code](https://github.com/TheDarkRoot/Tdr-Tool/tree/main/UserID) | — |
 
-> **Username OSINT** — hunt a handle across **75+ social networks** in parallel, with clean terminal output plus optional **JSON / CSV** export. Fast, dependency-light Bash.
-
-<p>
-  <a href="https://github.com/TheDarkRoot/UserID"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/TheDarkRoot/UserID/releases/tag/v2.2.0"><img src="https://img.shields.io/badge/RELEASE-v2.2.0-brightgreen?style=for-the-badge&logo=github"></a>
-  <img src="https://img.shields.io/github/stars/TheDarkRoot/UserID?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
-</p>
-
-<hr>
-
-<!-- =========================== Hasher =========================== -->
-### 🔓 Hasher
-
-> A **hash identifier &amp; cracker** supporting **45+ schemes** — bcrypt, argon2, scrypt, sha3, blake2, NTLM/LM and more. Auto-detects hash type, cracks with wordlists, runs in parallel. Installable via `pip install tdr-hasher`.
-
-<p>
-  <a href="https://github.com/TheDarkRoot/Hasher"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/TheDarkRoot/Hasher/releases/tag/v2.2.1"><img src="https://img.shields.io/badge/RELEASE-v2.2.1-brightgreen?style=for-the-badge&logo=github"></a>
-  <a href="https://pypi.org/project/tdr-hasher/"><img src="https://img.shields.io/pypi/v/tdr-hasher?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=ffd343"></a>
-  <img src="https://img.shields.io/github/stars/TheDarkRoot/Hasher?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
-</p>
-
-<hr>
-
-<!-- =========================== Hashgen =========================== -->
-### 🧮 Hashgen
-
-> A data-driven **hash generator** that turns any input into **45 hash types** at once — from MD5/SHA family to sha3, blake2 and keyed schemes. Installable via `pip install tdr-hashgen`.
-
-<p>
-  <a href="https://github.com/TheDarkRoot/Hashgen"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/TheDarkRoot/Hashgen/releases/tag/v2.2.0"><img src="https://img.shields.io/badge/RELEASE-v2.2.0-brightgreen?style=for-the-badge&logo=github"></a>
-  <a href="https://pypi.org/project/tdr-hashgen/"><img src="https://img.shields.io/pypi/v/tdr-hashgen?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=ffd343"></a>
-  <img src="https://img.shields.io/github/stars/TheDarkRoot/Hashgen?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
-</p>
-
-<hr>
-
-<!-- =========================== Tertext =========================== -->
-### 🔤 Tertext
-
-> A **word finder** that lists every word you can build from a set of letters — with wildcards, Scrabble scoring and a downloadable word list. Turkish-aware letter handling. Installable via `pip install tdr-tertext`.
-
-<p>
-  <a href="https://github.com/TheDarkRoot/Tertext"><img src="https://img.shields.io/badge/CODE-REPO-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/TheDarkRoot/Tertext/releases/tag/v2.2.1"><img src="https://img.shields.io/badge/RELEASE-v2.2.1-brightgreen?style=for-the-badge&logo=github"></a>
-  <a href="https://pypi.org/project/tdr-tertext/"><img src="https://img.shields.io/pypi/v/tdr-tertext?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=ffd343"></a>
-  <img src="https://img.shields.io/github/stars/TheDarkRoot/Tertext?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
-</p>
+```
+pkg install git python -y && git clone https://github.com/TheDarkRoot/Tdr-Tool && cd Tdr-Tool && bash Tdr-Tool.sh
+```
 
 <hr>
 
@@ -153,8 +107,8 @@
   <img src="https://img.shields.io/badge/Rainmeter-0a84ff?style=flat-square">
   <img src="https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white">
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
 </p>
 
 ## 📊 GitHub Stats
