@@ -56,8 +56,6 @@
   <img src="https://img.shields.io/badge/deps-0-brightgreen?style=for-the-badge">
 </p>
 
-📂 **Repo:** `https://github.com/TheDarkRoot/qBot` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/qBot/releases/tag/v2.25.0`
-
 <hr>
 
 <!-- ========================= TDRainmeter ========================= -->
@@ -71,8 +69,6 @@
   <img src="https://img.shields.io/github/stars/TheDarkRoot/TDRainmeter?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
   <img src="https://img.shields.io/badge/Rainmeter-Skin-0a84ff?style=for-the-badge">
 </p>
-
-📂 **Repo:** `https://github.com/TheDarkRoot/TDRainmeter` &nbsp;•&nbsp; 📦 **Releases:** `https://github.com/TheDarkRoot/TDRainmeter/releases`
 
 <hr>
 
@@ -88,8 +84,6 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
 </p>
 
-📂 **Repo:** `https://github.com/TheDarkRoot/Tdr-Tool` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/Tdr-Tool/releases/tag/v2.2.1`
-
 <hr>
 
 <!-- =========================== UserID =========================== -->
@@ -103,8 +97,6 @@
   <img src="https://img.shields.io/github/stars/TheDarkRoot/UserID?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
 </p>
-
-📂 **Repo:** `https://github.com/TheDarkRoot/UserID` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/UserID/releases/tag/v2.2.0`
 
 <hr>
 
@@ -120,8 +112,6 @@
   <img src="https://img.shields.io/github/stars/TheDarkRoot/Hasher?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
 </p>
 
-📂 **Repo:** `https://github.com/TheDarkRoot/Hasher` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/Hasher/releases/tag/v2.2.1`
-
 <hr>
 
 <!-- =========================== Hashgen =========================== -->
@@ -136,8 +126,6 @@
   <img src="https://img.shields.io/github/stars/TheDarkRoot/Hashgen?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
 </p>
 
-📂 **Repo:** `https://github.com/TheDarkRoot/Hashgen` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/Hashgen/releases/tag/v2.2.0`
-
 <hr>
 
 <!-- =========================== Tertext =========================== -->
@@ -151,8 +139,6 @@
   <a href="https://pypi.org/project/tdr-tertext/"><img src="https://img.shields.io/pypi/v/tdr-tertext?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=ffd343"></a>
   <img src="https://img.shields.io/github/stars/TheDarkRoot/Tertext?style=for-the-badge&color=ffd343&labelColor=0a0a0a&logo=github">
 </p>
-
-📂 **Repo:** `https://github.com/TheDarkRoot/Tertext` &nbsp;•&nbsp; 📦 **Release:** `https://github.com/TheDarkRoot/Tertext/releases/tag/v2.2.1`
 
 <hr>
 
