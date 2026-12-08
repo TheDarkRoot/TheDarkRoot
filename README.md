@@ -77,6 +77,7 @@
 > **All-in-one Termux/Linux toolkit** — four terminal tools under one menu. Launch any tool from the menu, or run each one **fully standalone** from its own folder. Clean, self-contained release (no CI/token clutter).
 
 <p>
+  <a href="https://github.com/TheDarkRoot/Tdr-Tool/actions/workflows/tests.yml"><img src="https://github.com/TheDarkRoot/Tdr-Tool/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
   <a href="https://github.com/TheDarkRoot/Tdr-Tool"><img src="https://img.shields.io/badge/code-repo-181717?logo=github" alt="repo"></a>
   <a href="https://github.com/TheDarkRoot/Tdr-Tool/releases/latest"><img src="https://img.shields.io/github/v/release/TheDarkRoot/Tdr-Tool?label=release&color=brightgreen" alt="release"></a>
   <a href="https://github.com/TheDarkRoot/Tdr-Tool/stargazers"><img src="https://img.shields.io/github/stars/TheDarkRoot/Tdr-Tool?color=ffd343" alt="stars"></a>
