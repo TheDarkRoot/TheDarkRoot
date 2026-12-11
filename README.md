@@ -62,7 +62,7 @@
 
 <p>
   <a href="https://github.com/TheDarkRoot/TDRainmeter"><img src="https://img.shields.io/badge/code-repo-181717?logo=github" alt="repo"></a>
-  <a href="https://github.com/TheDarkRoot/TDRainmeter/releases"><img src="https://img.shields.io/badge/download-portable-blue?logo=windows&logoColor=white" alt="download"></a>
+  <a href="https://github.com/TheDarkRoot/TDRainmeter/releases/latest"><img src="https://img.shields.io/github/v/release/TheDarkRoot/TDRainmeter?label=release&color=brightgreen" alt="release"></a>
   <a href="https://github.com/TheDarkRoot/TDRainmeter/stargazers"><img src="https://img.shields.io/github/stars/TheDarkRoot/TDRainmeter?color=ffd343" alt="stars"></a>
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white" alt="platform">
   <img src="https://img.shields.io/badge/made%20with-Rainmeter-0a84ff" alt="rainmeter">
